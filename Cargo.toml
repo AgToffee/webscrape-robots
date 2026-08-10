@@ -1,0 +1,10 @@
+[package]
+name = "webscrape-robots"
+version = "0.1.0"
+edition = "2021"
+description = "robots.txt parser and compliance checker"
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+anyhow = "1"
+url = "2"
+tokio = { version = "1", features = ["full"] }
